@@ -1,0 +1,11 @@
+{
+  "name": "growvanta-root",
+  "version": "1.0.0",
+  "description": "GrowVanta Full-Stack Social Media Agency Platform",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "seed": "npm --prefix backend run seed",
+    "install:all": "npm --prefix backend install && npm --prefix frontend install"
+  }
+}
